@@ -1,0 +1,3 @@
+# Planteamiento
+# Validación
+# Implementación
