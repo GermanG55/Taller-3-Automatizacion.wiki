@@ -5,7 +5,7 @@ Considerando que tenemos un recipiente con 3 sensores o inputs ubicados de forma
 
 Inputs | | | Outputs |  |  |  | |
 -- | -- | -- | -- | -- | -- | -- | -- |
-A | B | C | Vacío | Mínimo | Optimo | Superior | Error
+A | B | C | Vacío | Mínimo | Optimo | Exceso | Error
 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0
 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1
 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1
@@ -21,7 +21,7 @@ Luego de haber definido todas las entradas y sus salidas, realizamos un mapa de 
 -- | -- | -- | -- | -- | --
   |   | 00 | 01 | 11 | 10
 C | 0 | V | E | O | M
-C | 1 | E | E | S | E
+C | 1 | E | E | Ex | E
 
 con esto planteamos la siguiente ya podríamos hacer la simulación en openPLC para validar que funciona correctamente y pasar a realizarlo en CodeSYS y un prototipo en Arduino.
 
@@ -56,9 +56,11 @@ cuando ABC es igual a 110 el resultado debería ser "Ok" y coincide con lo mostr
 
 ![imagen](https://github.com/user-attachments/assets/74f2fd04-3a33-46c1-8fe3-e155aec66de5)
 
-cuando ABC es igual a 111 el resultado debería ser "Superior" y coincide con lo mostrado en la simulación.
+cuando ABC es igual a 111 el resultado debería ser "Exceso" y coincide con lo mostrado en la simulación.
 
 ![imagen](https://github.com/user-attachments/assets/c8b43c04-b39a-4325-81a5-c37f943407f6)
 
 # Implementación
-
+## Prototipo
+Para simular el funcionamiento usamos un dip switch de 4 posiciones y usamos las primeras 3 entradas como los sensores y 5 leds para ilustrar el estado como se puede ver en la imagen.
+![imagen](https://github.com/user-attachments/assets/b756e05a-aa86-4189-bc78-af5df2facc70)
